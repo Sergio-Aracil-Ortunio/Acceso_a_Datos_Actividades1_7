@@ -40,6 +40,7 @@ public class GestorCoches {
                     int anyo = Integer.parseInt(datos[3].trim());
                     Coches coche = new Coches(marca, modelo, color, anyo);
                     coches.add(coche);
+                    lineasValidas++;
                 }catch (NumberFormatException e) {
                     System.out.println("Línea " + lineasLeidas + " ignorada: año no numérico");
                     lineasIgnoradas++;
