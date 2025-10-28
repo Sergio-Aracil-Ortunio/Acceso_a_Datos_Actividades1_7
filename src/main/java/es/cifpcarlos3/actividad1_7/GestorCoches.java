@@ -1,6 +1,7 @@
 package es.cifpcarlos3.actividad1_7;
 
 import es.cifpcarlos3.actividad1_7.vo.Coches;
+import tools.jackson.dataformat.xml.XmlMapper;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -47,10 +48,11 @@ public class GestorCoches {
         } catch (IOException e) {
             System.out.println("Error: " + e.getMessage());
         }
-        try (var writer = Files.newBufferedWriter(xml, StandardCharsets.UTF_8)) {
+        try (var br = Files.newBufferedWriter(xml, StandardCharsets.UTF_8)) {
             var mapper = new XmlMapper();
-            mapper = mapper.writerWithDefaultPrettyPrinter();
-            writer.writeValue(writer, coches);
+
+            var writer = mapper.writerWithDefaultPrettyPrinter();
+            writer.writeValue(xml.toFile(), coches);
         }catch (IOException e){
             System.out.println("Error: " + e.getMessage());
         }

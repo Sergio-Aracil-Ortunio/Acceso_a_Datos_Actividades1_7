@@ -1,0 +1,26 @@
+<ArrayList>
+  <item>
+    <anyo>2019</anyo>
+    <color>rojo</color>
+    <marca>Seat</marca>
+    <modelo>Ibiza</modelo>
+  </item>
+  <item>
+    <anyo>2014</anyo>
+    <color>gris</color>
+    <marca>Ford</marca>
+    <modelo>Focus</modelo>
+  </item>
+  <item>
+    <anyo>2020</anyo>
+    <color>azul</color>
+    <marca>Volkswagen</marca>
+    <modelo>Golf</modelo>
+  </item>
+  <item>
+    <anyo>2022</anyo>
+    <color>blanco</color>
+    <marca>Toyota</marca>
+    <modelo>Corolla</modelo>
+  </item>
+</ArrayList>
